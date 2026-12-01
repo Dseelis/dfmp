@@ -8,6 +8,12 @@ NMdfmpAlbum_Umamusume = {
             "UI_dfmp_Umamusume_Song_02",
             "UI_dfmp_Umamusume_Song_03",
             "UI_dfmp_Umamusume_Song_04",
+            "UI_dfmp_Umamusume_Song_05",
+            "UI_dfmp_Umamusume_Song_06",
+            "UI_dfmp_Umamusume_Song_07",
+            "UI_dfmp_Umamusume_Song_08",
+            "UI_dfmp_Umamusume_Song_09",
+            "UI_dfmp_Umamusume_Song_10",
         },
     },
     media = {

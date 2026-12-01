@@ -193,4 +193,10 @@ UI_KO = {
     UI_dfmp_Umamusume_Song_02 = "03 Umamusume - UNLIMITED IMPACT",
     UI_dfmp_Umamusume_Song_03 = "04 Umamusume 2 ED",
     UI_dfmp_Umamusume_Song_04 = "01 Umamusume - Bokura no burubadodeizu",
+    UI_dfmp_Umamusume_Song_05 = "BRIGHTEST HEART",
+    UI_dfmp_Umamusume_Song_06 = "Meisho Doto Desu Funk (Umamusume)",
+    UI_dfmp_Umamusume_Song_07 = "Run, UmaMusume!",
+    UI_dfmp_Umamusume_Song_08 = "Uma Musume - Bakushin Bakushin Bakushinshin",
+    UI_dfmp_Umamusume_Song_09 = "Uma Musume - Girl's Legend U [Original]",
+    UI_dfmp_Umamusume_Song_10 = "ゆるゆるSAMBA",
 }

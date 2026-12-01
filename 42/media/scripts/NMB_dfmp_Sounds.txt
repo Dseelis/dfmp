@@ -1164,4 +1164,40 @@ module dfmp
         master = Music,
         clip { file = media/sound/dfmp/Umamusume/A-Side/UmamusumeSideA401UmamusumeBokuranoburubadodeizu.ogg, distanceMax = 30, }
     }
+    sound dfmpUmamusume05
+    {
+        category = Music,
+        master = Music,
+        clip { file = media/sound/dfmp/Umamusume/A-Side/UmamusumeSideA05BrightestHeart.ogg, distanceMax = 30, }
+    }
+    sound dfmpUmamusume06
+    {
+        category = Music,
+        master = Music,
+        clip { file = media/sound/dfmp/Umamusume/A-Side/UmamusumeSideA06MeishoDotoDesuFunk.ogg, distanceMax = 30, }
+    }
+    sound dfmpUmamusume07
+    {
+        category = Music,
+        master = Music,
+        clip { file = media/sound/dfmp/Umamusume/A-Side/UmamusumeSideA07RunUmaMusume.ogg, distanceMax = 30, }
+    }
+    sound dfmpUmamusume08
+    {
+        category = Music,
+        master = Music,
+        clip { file = media/sound/dfmp/Umamusume/A-Side/UmamusumeSideA08BakushinBakushinBakushinshin.ogg, distanceMax = 30, }
+    }
+    sound dfmpUmamusume09
+    {
+        category = Music,
+        master = Music,
+        clip { file = media/sound/dfmp/Umamusume/A-Side/UmamusumeSideA09GirlsLegendUOriginal.ogg, distanceMax = 30, }
+    }
+    sound dfmpUmamusume10
+    {
+        category = Music,
+        master = Music,
+        clip { file = media/sound/dfmp/Umamusume/A-Side/UmamusumeSideA10YuruyuruSamba.ogg, distanceMax = 30, }
+    }
 }
